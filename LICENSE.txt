@@ -1,0 +1,16 @@
+## LocalGrid LOGO 保護協議
+
+1. 本協議非開源協議, 其目的在於保護 LocalGrid-Electronics 及其創始人之原創圖示標識不被他人惡意使用或註冊
+
+2. 若你使用 LocalGrid-Electronics 及其創始者 qimuan7 (github) 或 xingqi-Gu (github) 所發佈的倉庫及其內容, 並且倉庫中含有此協議, 即默認你已知曉並同意其全部內容
+
+3. 本倉庫中的 /Protected 目錄中所有圖片或圖示 (.jpg .png .psd) 所有權歸屬 LocalGrid-Electronics 及其二位創始人, 其餘非上述者, 無論人或組織, 無論網路或現實, 在未經 LocalGrid-Electronics 及其二位創始人之正式許可前, 不得使用, 修改, 註冊, 商用, 二次創作等
+
+4. LocalGrid LOGO 保護協議只針對於保護明確聲明的私有圖片或圖示, 未在此列中的圖示允許非惡意之二次分發或修改, 亦允許以此風格創建屬於你的圖示
+
+5. 因註冊時留意到有和 LocalGrid-Electronics 相近之用戶或組織帳戶, 特此聲明, LocalGrid-Electronics 為我們組織帳戶之唯一名字, qimuan7 (github) 或 xingqi-Gu (github) 為永久創始人
+
+---
+
+來自創始人 qimuan7:
+
